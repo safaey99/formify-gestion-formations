@@ -42,4 +42,4 @@ formations_entreprise.sql         création de la base + données de test
 - Hiba Sabir
 - Chaimae Oulhaj
 - Fatima Id Mouh
-- Hamza Mohamed Salem Bedia
+- Hamza Mohamed Salem Bediaa
